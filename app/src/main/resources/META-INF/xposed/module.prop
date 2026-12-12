@@ -1,6 +1,6 @@
 name=最近任务隐藏
-version=v26.10.25
-versionCode=20261025
+version=v26.12.13
+versionCode=20261213
 author=TESE
 description=自定义最近任务应用显示/隐藏（ColorOS）
 minApiVersion=102
